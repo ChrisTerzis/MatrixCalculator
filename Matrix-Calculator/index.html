@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="app_title">Matrix - calculator</h1>
+    <!--Αρχικός πίνακας-->
+    <h2>Input values: </h2>
+    <form name="input_array">
+        <input type="text" name="number">
+        <input type="text" name="number">
+        <input type="text" name="number">
+        <input type="text" name="number"> 
+    </form>
+    <!--Buttons Ελέγχου-->
+    <div class="controls">
+        <button onclick="remove_element()" title="Decrease array size">-</button>
+        <input type="button" value="Resolve" onclick="array_funtcion()" title="Return solution">
+        <button onclick="location.reload()" title="Reload this page">Refresh</button>
+        <button onclick="add_element()" title="Increase array size">+</button>
+        <hr>
+    </div>
+    <!--Πίνακας Ταξινομημένος--> 
+    <div class="sorted_array">
+        <h2>Sorted values: </h2>
+        <div class="array_content" id="sorted_content">
+            <p class="num"></p>
+            <p class="num"></p>
+            <p class="num"></p>
+            <p class="num"></p>
+        </div>
+    </div>
+    <div class="max_value">
+        <h2>Max value: </h2>
+        <div class="array_content">
+            <p id="max_value"></p>
+        </div>
+    </div>
+    <div class="second_max">
+        <h2>2nd max value: </h2>
+        <div class="array_content">
+            <p id="second_max"></p>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-col">
+            <h3>HTML</h3>
+            <ul>
+                <li>form tag</li>
+                <li>input tag</li>
+                <li>div tag</li>
+                <li>classes</li>
+                <li>ids</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>CSS</h3>
+            <ul>
+                <li>basics</li>
+                <li>flexbox</li>
+                <li>media-queries</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>JavaScript</h3>
+            <ul>
+                <li>array variable</li>
+                <li>functions()</li>
+                <li>for-loops</li>
+                <li>if-cases</li>
+                <li>html-react</li>
+            </ul>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
